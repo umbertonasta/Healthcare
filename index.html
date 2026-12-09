@@ -87,7 +87,7 @@
       .cnt {
         flex: 1;
         overflow-y: auto;
-        padding: 0 15px 16px;
+        padding: 0 15px calc(88px + env(safe-area-inset-bottom));
         -webkit-overflow-scrolling: touch;
         scrollbar-width: none;
       }
@@ -98,8 +98,15 @@
       /* NAV */
       .nav {
         display: flex;
+        position: fixed;
+        left: 50%;
+        bottom: 0;
+        transform: translateX(-50%);
+        width: min(100%, 480px);
+        z-index: 1000;
         background: var(--s1);
         border-top: 1px solid #1f1f1f;
+        box-shadow: 0 -8px 24px rgba(0,0,0,.35);
         flex-shrink: 0;
         padding-bottom: env(safe-area-inset-bottom);
       }
@@ -1307,48 +1314,32 @@
   </details>
 </div>
 
-<div class="sec"><div class="sec-dot" style="background:var(--blue)"></div><div class="sec-lbl">Menu Elmec della settimana</div></div>
-<div class="tl-hint">Tocca il giorno per aprire la scelta consigliata e l’alternativa. I giorni restano flessibili: usa banana + 20 g di mandorle soprattutto nei workout o con pranzi più leggeri.</div>
+<div class="sec"><div class="sec-dot" style="background:var(--blue)"></div><div class="sec-lbl">Menu Elmec · 9–11 dicembre</div></div>
+<div class="tl-hint">Tocca il giorno per aprire la scelta consigliata e l’alternativa. Le calorie sono quelle pubblicate dalla mensa; le proteine restano stime indicative.</div>
 <div class="acc">
-<div class="ac-item"><div class="ac-h" onclick="swAcc(this)"><span class="ac-day">Lun</span><span class="ac-lbl">Lunedì 02/11 · allenamento flessibile</span><span class="ac-chev">﹀</span></div><div class="ac-body">
-<div class="ac-line"><span class="ac-p">Primo:</span> <span class="ac-s">Gnocchi alla rapa rossa con crema allo zola</span> <span class="ac-c">· 409 kcal</span></div>
-<div class="ac-line"><span class="ac-p">Secondo:</span> <span class="ac-s">Arrosto di vitello ai funghi</span> <span class="ac-c">· 379 kcal</span></div>
-<div class="ac-line"><span class="ac-p">Contorno:</span> <span class="ac-s">Verza stufata</span> <span class="ac-c">· 83 kcal</span></div>
-<div class="ac-note green">Scelta consigliata · 871 kcal · ~38–44 g proteine</div>
-<div class="ac-note"><strong>Alternativa:</strong> Linguine alla carbonara di salmone + seppie, patate e piselli + carote baby (858 kcal · ~34–40 g proteine).</div>
-<div class="ac-line ac-c" style="margin-top:8px">Pranzo già abbondante: banana e mandorle non sono necessarie a pranzo. Spostale nello spuntino solo se ti alleni o hai fame.</div>
+<div class="ac-item"><div class="ac-h" onclick="swAcc(this)"><span class="ac-day">Mer</span><span class="ac-lbl">Mercoledì 09/12 · ragù e polpo</span><span class="ac-chev">﹀</span></div><div class="ac-body">
+<div class="ac-line"><span class="ac-p">Primo:</span> <span class="ac-s">Mezze maniche con ragù bianco di vitello, timo e funghi</span> <span class="ac-c">· 565 kcal</span></div>
+<div class="ac-line"><span class="ac-p">Secondo:</span> <span class="ac-s">Polpo alla luciana</span> <span class="ac-c">· 202 kcal</span></div>
+<div class="ac-line"><span class="ac-p">Contorno:</span> <span class="ac-s">Finocchi gratinati</span> <span class="ac-c">· 94 kcal</span></div>
+<div class="ac-note green">Scelta consigliata · 861 kcal · ~40–50 g proteine</div>
+<div class="ac-note"><strong>Alternativa:</strong> linguine al nero e capesante al limone + arrosto di vitello con prugne e castagne + funghi trifolati (861 kcal · ~40–48 g proteine).</div>
+<div class="ac-line ac-c" style="margin-top:8px">Pranzo già abbondante: banana e mandorle sono facoltative e si possono spostare allo spuntino.</div>
 </div></div>
-<div class="ac-item"><div class="ac-h" onclick="swAcc(this)"><span class="ac-day">Mar</span><span class="ac-lbl">Martedì 03/11 · allenamento flessibile</span><span class="ac-chev">﹀</span></div><div class="ac-body">
-<div class="ac-line"><span class="ac-p">Primo:</span> <span class="ac-s">Risotto con zucca e taleggio</span> <span class="ac-c">· 495 kcal</span></div>
-<div class="ac-line"><span class="ac-p">Secondo:</span> <span class="ac-s">Cosce di pollo alla birra e rosmarino</span> <span class="ac-c">· 229 kcal</span></div>
-<div class="ac-line"><span class="ac-p">Contorno:</span> <span class="ac-s">Cavolfiori al vapore</span> <span class="ac-c">· 95 kcal</span></div>
-<div class="ac-note green">Scelta consigliata · 819 kcal · ~34–40 g proteine</div>
-<div class="ac-note"><strong>Alternativa:</strong> Zuppa di fagioli neri e pancetta + aletta di manzo con salsa alle castagne + patate sabbiose (714 kcal · ~31–37 g proteine).</div>
-<div class="ac-line ac-c" style="margin-top:8px">Con la scelta consigliata l’aggiunta Elmec è facoltativa. Nell’alternativa, banana e mandorle sono utili soprattutto se è un workout.</div>
+<div class="ac-item"><div class="ac-h" onclick="swAcc(this)"><span class="ac-day">Gio</span><span class="ac-lbl">Giovedì 10/12 · capesante e vitello</span><span class="ac-chev">﹀</span></div><div class="ac-body">
+<div class="ac-line"><span class="ac-p">Primo:</span> <span class="ac-s">Linguine al nero e capesante al limone</span> <span class="ac-c">· 433 kcal</span></div>
+<div class="ac-line"><span class="ac-p">Secondo:</span> <span class="ac-s">Arrosto di vitello con prugne e castagne</span> <span class="ac-c">· 346 kcal</span></div>
+<div class="ac-line"><span class="ac-p">Contorno:</span> <span class="ac-s">Funghi trifolati</span> <span class="ac-c">· 82 kcal</span></div>
+<div class="ac-note green">Scelta consigliata · 861 kcal · ~40–48 g proteine</div>
+<div class="ac-note"><strong>Alternativa:</strong> mezze maniche con ragù bianco di vitello, timo e funghi + polpo alla luciana + finocchi gratinati (861 kcal · ~40–50 g proteine).</div>
+<div class="ac-line ac-c" style="margin-top:8px">Le due combinazioni sono equivalenti nelle calorie; la rotazione evita di ripetere lo stesso pranzo.</div>
 </div></div>
-<div class="ac-item"><div class="ac-h" onclick="swAcc(this)"><span class="ac-day">Mer</span><span class="ac-lbl">Mercoledì 04/11 · allenamento flessibile</span><span class="ac-chev">﹀</span></div><div class="ac-body">
-<div class="ac-line"><span class="ac-p">Primo:</span> <span class="ac-s">Pasta all’arrabbiata</span> <span class="ac-c">· 428 kcal</span></div>
-<div class="ac-line"><span class="ac-p">Secondo:</span> <span class="ac-s">Piccantine di pollo con salsa alle noci</span> <span class="ac-c">· 195 kcal</span></div>
-<div class="ac-line"><span class="ac-p">Contorno:</span> <span class="ac-s">Finocchi al vapore</span> <span class="ac-c">· 63 kcal</span></div>
-<div class="ac-note green">Scelta consigliata · 686 kcal · ~33–39 g proteine</div>
-<div class="ac-note"><strong>Alternativa:</strong> Ravioli cacio e pepe, burro e salvia + merluzzo panato agli agrumi + patate al forno (937 kcal · ~31–37 g proteine).</div>
-<div class="ac-line ac-c" style="margin-top:8px">La scelta principale è equilibrata ma non molto calorica: se ti alleni, aggiungi banana + 20 g di mandorle. L’alternativa è già molto abbondante.</div>
-</div></div>
-<div class="ac-item"><div class="ac-h" onclick="swAcc(this)"><span class="ac-day">Gio</span><span class="ac-lbl">Giovedì 05/11 · allenamento flessibile</span><span class="ac-chev">﹀</span></div><div class="ac-body">
-<div class="ac-line"><span class="ac-p">Primo:</span> <span class="ac-s">Spaghettone alle vongole e bottarga</span> <span class="ac-c">· 386 kcal</span></div>
-<div class="ac-line"><span class="ac-p">Secondo:</span> <span class="ac-s">Filetto di ricciola, olive e pomodorini</span> <span class="ac-c">· 208 kcal</span></div>
-<div class="ac-line"><span class="ac-p">Contorno:</span> <span class="ac-s">Patate prezzemolate</span> <span class="ac-c">· 265 kcal</span></div>
-<div class="ac-note green">Scelta consigliata · 859 kcal · ~36–42 g proteine</div>
-<div class="ac-note"><strong>Alternativa:</strong> Pasta aglio, olio e peperoncino + bocconcini di tacchino con cipolla e salsa di soia + broccoli al vapore (768 kcal · ~34–40 g proteine).</div>
-<div class="ac-line ac-c" style="margin-top:8px">La scelta consigliata è adatta anche a un workout e non richiede l’aggiunta Elmec. Con l’alternativa usala solo se serve per il totale giornaliero.</div>
-</div></div>
-<div class="ac-item"><div class="ac-h" onclick="swAcc(this)"><span class="ac-day">Ven</span><span class="ac-lbl">Venerdì 06/11 · allenamento flessibile</span><span class="ac-chev">﹀</span></div><div class="ac-body">
-<div class="ac-line"><span class="ac-p">Primo:</span> <span class="ac-s">Pasta con pesto di pistacchio e ricotta</span> <span class="ac-c">· 514 kcal</span></div>
-<div class="ac-line"><span class="ac-p">Secondo:</span> <span class="ac-s">Nasello gratinato al basilico e limone</span> <span class="ac-c">· 219 kcal</span></div>
-<div class="ac-line"><span class="ac-p">Contorno:</span> <span class="ac-s">Cavolfiori al vapore</span> <span class="ac-c">· 95 kcal</span></div>
-<div class="ac-note green">Scelta consigliata · 828 kcal · ~34–40 g proteine</div>
-<div class="ac-note"><strong>Alternativa:</strong> Risotto con noci e fonduta di toma + hamburger di manzo alla griglia + finocchi gratinati (777 kcal · ~35–41 g proteine).</div>
-<div class="ac-line ac-c" style="margin-top:8px">Entrambe le combinazioni sono già complete. Banana e mandorle restano facoltative e possono essere spostate nello spuntino.</div>
+<div class="ac-item"><div class="ac-h" onclick="swAcc(this)"><span class="ac-day">Ven</span><span class="ac-lbl">Venerdì 11/12 · vongole e nasello</span><span class="ac-chev">﹀</span></div><div class="ac-body">
+<div class="ac-line"><span class="ac-p">Primo:</span> <span class="ac-s">Linguine alle vongole e pesto</span> <span class="ac-c">· 531 kcal</span></div>
+<div class="ac-line"><span class="ac-p">Secondo:</span> <span class="ac-s">Trancio di nasello al pane e limone</span> <span class="ac-c">· 199 kcal</span></div>
+<div class="ac-line"><span class="ac-p">Contorno:</span> <span class="ac-s">Broccoli al vapore</span> <span class="ac-c">· 99 kcal</span></div>
+<div class="ac-note green">Scelta consigliata · 829 kcal · ~40–50 g proteine</div>
+<div class="ac-note"><strong>Alternativa:</strong> zuppa rustica di legumi e verdura + nodino di maiale alla griglia + patate al rosmarino (663 kcal · ~32–40 g proteine).</div>
+<div class="ac-line ac-c" style="margin-top:8px">La scelta principale è già completa. Nell’alternativa, banana e mandorle sono utili soprattutto se è un giorno workout.</div>
 </div></div>
 </div>
 <div class="tip"><strong>Mandorle + banana:</strong> sono un’aggiunta alla mensa, non fanno parte delle calorie indicate nei piatti Elmec. Se il pranzo supera già 800 kcal, puoi spostarle nello spuntino o non usarle.</div>
@@ -1806,7 +1797,10 @@
           {n:"Skyr",q:"150 g",p:16,k:100},{n:"Whey",q:"20–30 g",p:20,k:100},{n:"Banana",q:"1",p:1,k:100},{n:"Mela",q:"1",p:0.5,k:80},{n:"Gallette",q:"2–3",p:2,k:90},{n:"Oaties",q:"40 g",p:3,k:170},{n:"Mandorle",q:"15–20 g",p:3,k:110}
         ]
       };
-      const elmecMenus={
+      const elmecMenus={  
+          "2026-12-09":{standard:{n:"Elmec · Consigliato",q:"Mezze maniche con ragù bianco di vitello, timo e funghi + polpo alla luciana + finocchi gratinati",p:45,k:861},alternative:{n:"Elmec · Alternativa",q:"Linguine al nero e capesante al limone + arrosto di vitello con prugne e castagne + funghi trifolati",p:44,k:861}},  
+          "2026-12-10":{standard:{n:"Elmec · Consigliato",q:"Linguine al nero e capesante al limone + arrosto di vitello con prugne e castagne + funghi trifolati",p:44,k:861},alternative:{n:"Elmec · Alternativa",q:"Mezze maniche con ragù bianco di vitello, timo e funghi + polpo alla luciana + finocchi gratinati",p:45,k:861}},  
+          "2026-12-11":{standard:{n:"Elmec · Consigliato",q:"Linguine alle vongole e pesto + trancio di nasello al pane e limone + broccoli al vapore",p:45,k:829},alternative:{n:"Elmec · Alternativa",q:"Zuppa rustica di legumi e verdura + nodino di maiale alla griglia + patate al rosmarino",p:36,k:663}},
         "2026-11-02":{standard:{n:"Elmec · Consigliato",q:"Gnocchi alla rapa rossa con crema allo zola + arrosto di vitello ai funghi + verza stufata",p:41,k:871},alternative:{n:"Elmec · Alternativa",q:"Linguine alla carbonara di salmone + seppie, patate e piselli + carote baby",p:37,k:858}},
         "2026-11-03":{standard:{n:"Elmec · Consigliato",q:"Risotto con zucca e taleggio + cosce di pollo alla birra e rosmarino + cavolfiori al vapore",p:37,k:819},alternative:{n:"Elmec · Alternativa",q:"Zuppa di fagioli neri e pancetta + aletta di manzo con salsa alle castagne + patate sabbiose",p:34,k:714}},
         "2026-11-04":{standard:{n:"Elmec · Consigliato",q:"Pasta all’arrabbiata + piccantine di pollo con salsa alle noci + finocchi al vapore",p:36,k:686},alternative:{n:"Elmec · Alternativa",q:"Ravioli cacio e pepe, burro e salvia + merluzzo panato agli agrumi + patate al forno",p:34,k:937}},
